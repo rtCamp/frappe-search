@@ -1,3 +1,13 @@
+> [!WARNING]
+> **Frappe Search has been archived.** This repository is now read-only. The code and project history remain publicly available for reference, but we no longer accept new development, issues, or pull requests.
+
+## Reason for archiving
+
+We built Frappe Search to add global search to Frappe applications that did not have it. Frappe applications now provide their own global search or SQLite-based search.
+
+Because these applications now cover this need themselves, a separate search app is no longer required.
+
+
 ## Frappe Search
 
 Frappe Search enables powerful, global search functionality across your custom Frappe apps.
